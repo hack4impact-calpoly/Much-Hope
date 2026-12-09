@@ -1,6 +1,6 @@
 # MUCH HOPE
 
-{An organization helping the homeless people in San Jose, CA area}
+An organization helping the homeless people in San Jose, CA area.
 
 ## Table of Contents
 
@@ -13,7 +13,7 @@
 
 ### Purpose
 
-{Like most metropolitan areas, San Jose California has a large homeless population. This under-served segment of the community has a continuing need for food, clothing, personal hygiene materials, and some form of shelter. The dedicated staff of Much Hope endeavors to provide for the physical needs of the homeless community by purchasing needed materials with self-contributed funds. Emotional and spiritual needs are addressed by conversation and – whenever possible – prayer with each homeless person. The needs of the homeless far exceed the financial resources of the Much Hope staff. A contribution will increase the scope and effectiveness of this important ministry.}
+Like most metropolitan areas, San Jose California has a large homeless population. This under-served segment of the community has a continuing need for food, clothing, personal hygiene materials, and some form of shelter. The dedicated staff of Much Hope endeavors to provide for the physical needs of the homeless community by purchasing needed materials with self-contributed funds. Emotional and spiritual needs are addressed by conversation and – whenever possible – prayer with each homeless person. The needs of the homeless far exceed the financial resources of the Much Hope staff. A contribution will increase the scope and effectiveness of this important ministry.
 
 ### Team
 
